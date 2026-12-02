@@ -1,4 +1,4 @@
-"# Le-Football" 
+
 # ATELIER : CHERCHER ET PARTAGER DES INFORMATIONS FIABLES
 
 **Thème :** Football  
